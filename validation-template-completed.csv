@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input: valid non-returned record,Record retained; sales and profit calculate correctly,483 valid rows retained; formula checked: quantity × unit_price,PASS,cleaned-sales.csv; calculated sales and profit columns
+T02,Missing or empty input: missing unit_price,Exclude record from profitability analysis; do not impute,10 raw rows have missing unit_price; excluded after deduplication,PASS,Missing-price count and cleaning rule
+T03,Constraint violation: invalid date / duplicate order_id,Remove repeated IDs and exclude invalid dates,25 duplicate rows; 12 invalid dates detected,PASS,Unique order_id and valid-date checks

@@ -1,0 +1,8 @@
+Baseline sales: 699180.00
+Cost: 454517.12
+Profit: 244662.88
+Margin %: 34.9928
+Returns scenario: 4113.44
+Office scenario: 3448.40
+South scenario: 1424.00
+Combined: 8985.84
